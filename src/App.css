@@ -1,0 +1,161 @@
+body {
+  display: block;
+  margin: 0;
+  background: #f0f3f8;
+  color: #1b2940;
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pagina {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: clamp(24px, 6vw, 64px) 16px;
+  text-align: left;
+}
+
+.tarjeta {
+  padding: clamp(16px, 4vw, 30px);
+  background: #fff;
+  border: 1px solid #dce4ef;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgb(27 41 64 / 6%);
+}
+
+.tarjeta + .tarjeta {
+  margin-top: 20px;
+}
+
+.tarjeta h1,
+.tarjeta h2 {
+  margin: 0 0 20px;
+  color: #162743;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.tarjeta h1 {
+  font-size: clamp(1.5rem, 4vw, 2.125rem);
+}
+
+.tarjeta h2 {
+  font-size: 1.35rem;
+}
+
+.tabla {
+  overflow-x: auto;
+  border: 1px solid #dce4ef;
+  border-radius: 10px;
+}
+
+.tabla table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla thead {
+  background: #edf2fa;
+  color: #344a6a;
+}
+
+.tabla th,
+.tabla td {
+  padding: 12px 14px;
+  text-align: left;
+}
+
+.tabla tbody tr {
+  border-top: 1px solid #e4eaf3;
+}
+
+.tabla tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.tabla td:last-child {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.pagina button,
+.pagina input {
+  box-sizing: border-box;
+  min-height: 40px;
+  padding: 7px 10px;
+  border: 1px solid #c5d1e2;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.pagina input {
+  width: 100%;
+  min-width: 0;
+  background: white;
+  color: #1b2940;
+}
+
+.tabla input {
+  min-width: 6rem;
+}
+
+.tabla button {
+  background: #edf2fa;
+  color: #243f66;
+  cursor: pointer;
+}
+
+.tabla button + button {
+  margin-left: 6px;
+  border-color: #244e87;
+  background: #244e87;
+  color: white;
+}
+
+.tabla button:hover {
+  filter: brightness(0.94);
+}
+
+.pagina :is(button, input):focus-visible {
+  outline: 2px solid #3569a8;
+  outline-offset: 2px;
+}
+
+.campos-fecha {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.campos-fecha label {
+  display: grid;
+  gap: 6px;
+  color: #344a6a;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.resultado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin: 18px 0 0;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: #eaf3ff;
+  color: #244a7b;
+}
+
+.resultado strong {
+  font-size: 1.125rem;
+}
